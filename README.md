@@ -1,14 +1,12 @@
-<img width="1696" height="1696" alt="SA&#39;EEDIY INT SCH NEW" src="https://github.com/user-attachments/assets/bc09cd62-f488-4c01-9477-a634556424b1" />
-# Sa-eediy-International-School
-
 <!DOCTYPE html>
+# Sa-eediy-International-School
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Sa'eediy International School - Quality Education, Islamic Values, Bright Future.">
     <title>Sa'eediy International School</title>
-
+<img width="1696" height="1696" alt="SA&#39;EEDIY INT SCH NEW" src="https://github.com/user-attachments/assets/bc09cd62-f488-4c01-9477-a634556424b1" />
     <style>
         * {
             margin: 0;
