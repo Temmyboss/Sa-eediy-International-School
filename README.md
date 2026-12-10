@@ -1,3 +1,4 @@
+<img width="1696" height="1696" alt="SA&#39;EEDIY INT SCH NEW" src="https://github.com/user-attachments/assets/bc09cd62-f488-4c01-9477-a634556424b1" />
 # Sa-eediy-International-School
 
 <!DOCTYPE html>
