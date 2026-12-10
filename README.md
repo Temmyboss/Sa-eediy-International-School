@@ -391,7 +391,7 @@
     <!-- HEADER -->
     <header>
         <div class="logo-area">
-            <img width="1696" height="1696" alt="SA&#39;EEDIY INT SCH NEW" src="https://github.com/user-attachments/assets/bc09cd62-f488-4c01-9477-a634556424b1" />
+            <img <img width="1530" height="1403" alt="logo 2" src="https://github.com/user-attachments/assets/5ff74c6b-6832-4f8d-9bd4-b33ea879968b" />
             <div>
                 <h2>SA'EEDIY</h2>
                 <p>INTERNATIONAL SCHOOL</p>
