@@ -535,7 +535,7 @@
             Join the Sa'eediy International School family today.
         </p>
 
-        <a href="https://wa.me/2348033439539"
+        <a href="https://wa.me/2348039249036"
            class="btn btn-orange">
             Apply Through WhatsApp
         </a>
