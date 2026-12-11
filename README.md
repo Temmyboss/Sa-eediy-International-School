@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-# Sa-eediy-International-School
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -391,7 +390,7 @@
     <!-- HEADER -->
     <header>
         <div class="logo-area">
-            <img width="1530" height="1403" alt="logo 2" src="https://github.com/user-attachments/assets/5ff74c6b-6832-4f8d-9bd4-b33ea879968b" />
+            <img width="1530" height="1403" alt="logo 2" src="https://github.com/user-attachments/assets/5ff74c6b-6832-4f8d-9bd4-b33ea879968b"/>
             <div>
                 <h2>SA'EEDIY</h2>
                 <p>INTERNATIONAL SCHOOL</p>
